@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\User\\Desktop\\Equipo\\Miproyecto\\Miproyecto.csproj": {}
+    "C:\\Users\\matis\\Desktop\\Nueva carpeta\\PracticaPF\\Miproyecto.csproj": {}
   },
   "projects": {
-    "C:\\Users\\User\\Desktop\\Equipo\\Miproyecto\\Miproyecto.csproj": {
+    "C:\\Users\\matis\\Desktop\\Nueva carpeta\\PracticaPF\\Miproyecto.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\User\\Desktop\\Equipo\\Miproyecto\\Miproyecto.csproj",
+        "projectUniqueName": "C:\\Users\\matis\\Desktop\\Nueva carpeta\\PracticaPF\\Miproyecto.csproj",
         "projectName": "Miproyecto",
-        "projectPath": "C:\\Users\\User\\Desktop\\Equipo\\Miproyecto\\Miproyecto.csproj",
-        "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\User\\Desktop\\Equipo\\Miproyecto\\obj\\",
+        "projectPath": "C:\\Users\\matis\\Desktop\\Nueva carpeta\\PracticaPF\\Miproyecto.csproj",
+        "packagesPath": "C:\\Users\\matis\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\matis\\Desktop\\Nueva carpeta\\PracticaPF\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\matis\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
