@@ -1,0 +1,5 @@
+C:\Users\rafat\ipgg\PracticaPF\obj\Debug\net10.0\Miproyecto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rafat\ipgg\PracticaPF\obj\Debug\net10.0\Miproyecto.AssemblyInfoInputs.cache
+C:\Users\rafat\ipgg\PracticaPF\obj\Debug\net10.0\Miproyecto.AssemblyInfo.cs
+C:\Users\rafat\ipgg\PracticaPF\obj\Debug\net10.0\Miproyecto.csproj.CoreCompileInputs.cache
+C:\Users\rafat\ipgg\PracticaPF\obj\Debug\net10.0\Miproyecto.sourcelink.json
